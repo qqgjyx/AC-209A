@@ -33,3 +33,6 @@ __pycache__/
 /doc/midterm*/practice_209a/*answers*
 /doc/midterm*/quizzes_*_tested_points.md
 /doc/midterm*/midterm*_practice.html
+
+# Section solution notebooks from the staff: kept local, not published.
+/sections/*/*_solutions.ipynb
